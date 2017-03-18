@@ -1,0 +1,15 @@
+**Process**
+Our team is planning to build a web app that will allow rescue teams on the ground to search for missing person in the most efficient way possible.
+
+**Steps**
+*First meeting the representatives of the organization.
+*Project Design (features, structure, etc.)
+*Division of labor between team members.
+*Start Working and testing each step.
+
+**Risk management**
+
+**Remarks**
+* We are planing to work in [Waterfall](https://en.wikipedia.org/wiki/Waterfall_model) model software development.
+* The project is planned to built in JavaScript - web application.
+* We plan to share our project in GitHub and work synchronized with that tool.
