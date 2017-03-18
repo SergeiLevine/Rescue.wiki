@@ -31,9 +31,9 @@ Team Values
 
 A.variable without capital letters. ...and more to be comming...
 
-Team Communication
+**Team Communication**
 
-We discuss development at our gitter channel
+We discuss development at our [gitter channel](https://gitter.im/Megilot-Rescue/Lobby#)
 
 Contact us
 
