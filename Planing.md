@@ -2,10 +2,10 @@
 Our team is planning to build a web app that will allow rescue teams on the ground to search for missing person in the most efficient way possible.
 
 **Steps**
-*First meeting the representatives of the organization.
-*Project Design (features, structure, etc.)
-*Division of labor between team members.
-*Start Working and testing each step.
+* First meeting the representatives of the organization.
+* Project Design (features, structure, etc.)
+* Division of labor between team members.
+* Start Working and testing each step.
 
 **Risk management**
 
