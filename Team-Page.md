@@ -2,12 +2,13 @@ Team Page
 
 Team Members
 
-Nadav Eshed
-Sergei Levine
-Tal Rofeh
-David Kaliner
-Daniel Potashnikov
-Alexey Kourin
+Nadav Eshed,
+Sergei Levine,
+Tal Rofeh,
+David Kaliner,
+Daniel Potashnikov,
+Alexey Kourin.
+
 Team Diversity
 
 We are 6 people at different ages (25-32) from different countries of origins (Russia, USA and Israel). 
