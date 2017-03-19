@@ -13,7 +13,7 @@
 <img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/11259696_10206870442261942_8894130033703291187_n.jpg?oh=facbdb8a17e960f4f72b217a75e3b5a3&oe=59272EAB" width="100" height="100">
 
 
-## Team Members: 
+## Team Members arranged according to the pictures: 
 
 Nadav Eshed,
 Tal Rofeh,
