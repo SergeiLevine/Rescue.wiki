@@ -39,7 +39,7 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 Development will be in Notepad++ environment and WordPress.
 
 * Tools
-JavaScript,Angular2, MySQL.
+JavaScript,Angular2, MySQL,[Open street map Libaries](http://wiki.openstreetmap.org/wiki/Frameworks#Webmaps).
 
 * Deployment using
 Azure.
