@@ -21,8 +21,7 @@ Alexey Kourin.
 
 ## Team Diversity:
 
-We are 6 people at different ages (25-32) from different countries of origins (Russia, USA and Israel). 
-
+We are 6 Students in different ages (25-32), from different countries of origins (Russia, USA, Turkey and Israel). 
 
 Additional organizations who would be interested in our project:
 
