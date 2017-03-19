@@ -14,18 +14,18 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 ** Development
 we will use "Brackats" environment and WordPress.
 
-** Tools
+* Tools
 JavaScript.
 
-** Deployment
+* Deployment
 Azure.
 
-** Version Control
+* Version Control
 Github
 
-** Coding Convention
+* Coding Convention
 
-** Initial Architecture
+* Initial Architecture
 
 **Remarks**
 * We are planing to work in [Waterfall](https://en.wikipedia.org/wiki/Waterfall_model) model software development.
