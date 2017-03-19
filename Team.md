@@ -1,6 +1,6 @@
 # The Team:
 
-##Team Members: 
+## Team Members: 
 
 Nadav Eshed,
 Sergei Levine,
@@ -9,7 +9,7 @@ David Kaliner,
 Daniel Potashnikov,
 Alexey Kourin.
 
-##Team Diversity:
+## Team Diversity:
 
 We are 6 people at different ages (25-32) from different countries of origins (Russia, USA and Israel). 
 
@@ -18,7 +18,7 @@ Additional organizations who would be interested in our project:
 
 Search and Rescue teams around the world.
 
-##Team Communication:
+## Team Communication:
 
 We discuss development at our [gitter channel](https://gitter.im/Megilot-Rescue/Lobby#)
 
