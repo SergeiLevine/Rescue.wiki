@@ -7,7 +7,7 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 * Division of labor between team members.
 * Start Working and testing each step.
 
-[**Risk management**](https://www.dropbox.com/s/q568yxbspgpampn/Risk%20Management.pdf?dl=0)
+[**Risk management**](https://github.com/SergeiLevine/Rescue/blob/master/Risk%20Management.pdf)
 
 **Remarks**
 * We are planing to work in [Waterfall](https://en.wikipedia.org/wiki/Waterfall_model) model software development.
