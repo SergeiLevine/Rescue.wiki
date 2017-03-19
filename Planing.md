@@ -11,11 +11,23 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 
 [**Risk management**](https://github.com/SergeiLevine/Rescue/blob/master/Risk%20Management.pdf)
 
+| Risk          | Severity      | Response |
+| ------------- |:-------------| :-----  |
+| A tight schedule | High | Well defined goals and timetables for each iteration   |
+| Change of customer demands | High    | Communication with the customer in order to maintain updated with customer demands |
+|Cross platform ability (Android , iOS , Windows) |High   | The app will be developed as a web based app, to try and avoid the issue  |
+| Lack of programmer experience   | High |Consulting with the course staff as well as outside sources |
+| Security issues |Medium|The app will be secured with a login process|
+|Lacking team member communication| Low| Weekly iteration meetings and discussion |
+| Programmer unavailability|Low|Division into groups of at least two programmers per assignment |
+| Limited resources| Medium | Request of funds from the relevant factors and notifying the customer of probable additional cost |
+
+
 * Development
-we will use "Brackats" environment and WordPress.
+Development will be in Notepad++ environment and WordPress.
 
 * Tools
-JavaScript.
+JavaScript,Angular2, MySQL.
 
 * Deployment
 Azure.
