@@ -19,6 +19,12 @@ Sergei Levine,
 David Kaliner,
 Alexey Kourin.
 
+
+## The Client:
+
+Rescue unit "Megilot Dead Sea" operates in the northern Judean Desert providing assistance to travelers in trouble, injured or have lost their way. The unit is one of twelve operating units across the country from the Metula to Eilat. All members of the unit are volunteers working out of faith and a desire to offer assistance to any person acting for the sake of saving lives. [official website]
+
+
 ## Team Diversity:
 
 We are 6 Students in different ages (25-32), from different countries of origins (Russia, USA, Turkey and Israel). 
