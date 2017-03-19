@@ -11,7 +11,7 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 
 [**Risk management**](https://github.com/SergeiLevine/Rescue/blob/master/Risk%20Management.pdf)
 
-** Development
+* Development
 we will use "Brackats" environment and WordPress.
 
 * Tools
