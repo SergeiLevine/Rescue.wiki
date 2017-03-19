@@ -6,7 +6,7 @@
 
 <img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/535945_10203413937574765_7046535264356526407_n.jpg?oh=70088d76d1c714603464330694d02bc0&oe=5967F58D" width="100" height="100">
 
-<img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/12800351_10207589714214246_1587631801297432662_n.jpg?oh=f97f593625c5842e0aeeca6f8a6de653&oe=59251971" width="100" height="100"> xx
+<img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/12800351_10207589714214246_1587631801297432662_n.jpg?oh=f97f593625c5842e0aeeca6f8a6de653&oe=59251971" width="100" height="100">
 
 <img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t31.0-8/195047_101834073234648_7030682_o.jpg?oh=9d5747b08afb3d99bef4cafb72a73265&oe=5970BA13" width="100" height="100">
 
