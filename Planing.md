@@ -3,13 +3,25 @@
 **Process**
 Our team is planning to build a web app that will allow rescue teams on the ground to search for missing person in the most efficient way possible.
 
+**General list of product features:**
+* Login – separate for admin and user
+* Track GPS and display location on central computer real time
+* Ability of admin to generate/end event and define search area 
+* Database management containing the details of search party members
+* Push messages to search party members and to central computer
+* Ability to send pictures to central computer
+* When offline save GPS data and upload when able.
+
+
 **Steps**
 * First meeting the representatives of the organization.
 * Project Design (features, structure, etc.)
 * Division of labor between team members.
 * Start Working and testing each step.
 
-[**Risk management**](https://github.com/SergeiLevine/Rescue/blob/master/Risk%20Management.pdf)
+
+
+
 
 | Risk          | Severity      | Response |
 | ------------- |:-------------| :-----  |
@@ -29,15 +41,14 @@ Development will be in Notepad++ environment and WordPress.
 * Tools
 JavaScript,Angular2, MySQL.
 
-* Deployment
+* Deployment using
 Azure.
 
-* Version Control
+* Version Control using
 Github
 
-* Coding Convention
+* Coding Convention: [Google](https://google.github.io/styleguide/javascriptguide.xml)
 
-* Initial Architecture
 
 **Remarks**
 * We are planing to work in [Waterfall](https://en.wikipedia.org/wiki/Waterfall_model) model software development.
