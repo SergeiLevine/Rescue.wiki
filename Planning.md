@@ -37,7 +37,7 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 ![](https://raw.githubusercontent.com/SergeiLevine/Rescue/master/RescueDiagram.jpg)
 
 * Development
-Development will be in Notepad++ environment and WordPress.
+ will be in Notepad++ environment and WordPress.
 
 * Tools
 JavaScript,Angular2, MySQL,[Open street map Libaries](http://wiki.openstreetmap.org/wiki/Frameworks#Webmaps). ,[Open street map GIT](https://github.com/kenguest/Services_Openstreetmap/) , [Israel Hiking](https://github.com/IsraelHikingMap/Site)
