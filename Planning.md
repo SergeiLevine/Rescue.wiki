@@ -34,6 +34,7 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 | Programmer unavailability|Low|Division into groups of at least two programmers per assignment |
 | Limited resources| Medium | Request of funds from the relevant factors and notifying the customer of probable additional cost |
 
+![](https://raw.githubusercontent.com/SergeiLevine/Rescue/master/RescueDiagram.jpg)
 
 * Development
 Development will be in Notepad++ environment and WordPress.
