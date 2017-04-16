@@ -27,7 +27,7 @@ Rescue unit "Megilot Dead Sea" operates in the northern Judean Desert providing 
 
 ## Team Diversity:
 
-We are 6 Students in different ages (25-32), from different countries of origins (Russia, USA, Turkey and Israel). 
+We are 6 Students in different ages (25-32), each of us with a different background(Russia, USA, Turkey and Israel). Grew up in a different parts of the world with a different cultures, we are using that to our advantage. By combining different ideas and opinions we create something that is much better and not simple and linear. In our group every team member has his weaknesses and his strengths, someones weakness is other's strength, by backing each other we have created a great team.
 
 ## Additional organizations who would be interested in our project:
 
