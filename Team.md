@@ -22,16 +22,17 @@ Alexey Kourin.
 
 ## The Client:
 
-Rescue unit "Megilot Dead Sea" operates in the northern Judean Desert providing assistance to travelers in trouble, injured or have lost their way. The unit is one of twelve operating units across the country from the Metula to Eilat. All members of the unit are volunteers working out of faith and a desire to offer assistance to any person acting for the sake of saving lives. [official website]
+Rescue unit "Megilot Dead Sea" operates in the northern Judean Desert providing assistance to travelers who are introuble, 
+injured or have lost their way. The unit is one of twelve operating units across the country from the Metula to Eilat. All members of the unit are volunteers working out of good faith and a desire to offer assistance to any person. They are acting soley for the sake of saving lives. [official website]
 
 
 ## Team Diversity:
 
-We are 6 Students in different ages (25-32), each of us with a different background(Russia, USA, Turkey and Israel). Grew up in a different parts of the world with a different cultures, we are using that to our advantage. By combining different ideas and opinions we create something that is much better and not simple and linear. In our group every team member has his weaknesses and his strengths, someones weakness is other's strength, by backing each other we have created a great team.
+We are 6 Students of different ages (25-32), each of us with a different background(Russia, USA, Turkey and Israel).We all grew up in different parts of the world with a different cultures.We are using that cultural diversity to our advantage. By combining different ideas and opinions we create something that is much better than the sum of our parts and not simple and linear. In our group every team member has his weaknesses and his strengths, and our various backgrounds allow us to compliment each other's weaknesses. We believe this cultural mix has created a great team.
 
 ## Additional organizations who would be interested in our project:
 
-Search and Rescue teams around the world.
+First and foremost we believe eventually this project could prove useful to the other Israeli Search and Rescue teams and perhaps also around the world.
 
 ## Team Values 
 
@@ -41,7 +42,7 @@ Search and Rescue teams around the world.
 
 * The Team is committed to making participation in this project a harassment-free experience for everyone, regardless of level of experience, gender, gender identity and expression, sexual orientation, disability, personal appearance, body size, race, ethnicity, age, or religion.
 
-* The Team condemn any type of sexual language or imagery, derogatory comments or personal attacks, trolling, public or private harassment, insults, or other unprofessional conduct by any one of the participants and group members.
+* The Team condemns any type of sexual language or imagery, derogatory comments or personal attacks, trolling, public or private harassment, insults, or other unprofessional conduct by any one of the participants and group members.
 
 ## Team Communication:
 
