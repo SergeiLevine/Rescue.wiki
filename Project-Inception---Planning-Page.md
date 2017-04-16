@@ -4,12 +4,12 @@
 Our team is planning to build a web app that will allow rescue teams on the ground to search for missing person in the most efficient way possible.
 
 **General list of product features:**
-* Login – separate for admin and user
-* Track GPS and display location on central computer real time
-* Ability of admin to generate/end event and define search area 
-* Database management containing the details of search party members
-* Push messages to search party members and to central computer
-* Ability to send pictures to central computer
+* Login – separate for admin and user.
+* Track GPS and display location on central computer in real time.
+* Ability of admin to generate/end event and define search area. 
+* Database management containing the details of search party members.
+* Push messages to search party members and to central computer.
+* Ability to send pictures to central computer.
 * When offline save GPS data and upload when able.
 
 
