@@ -1,11 +1,9 @@
 # SDS - Software Design Specification
 
 ## Introduction Document Goals
+- SDS - Software Design Specification This Document is a documentation and its main goal is to give us a little " peek " to our system,it will demonstrate us the functionality of our app,how the app answers on the costumer's requirements ,and how the app deals with the varies edge cases that were derived from the SRS Document,
 
 ### Main Product Features & Capabilities
-|   *   |**Main ability**  |**Description**             | **Risks**                            |         
-| ----- | ------------ | ------------------------------ | ------------------------------------ | 
-|1|login-authentication |the user will enter his username and password (given by the organization)and the system will 
 
 ## Related Documentation
 - [[user manual]]
