@@ -19,7 +19,7 @@ SDS - Software Design Specification This Document is a documentation and its mai
 
 ### CRC Cards & Class Diagrams
 
-### Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence Diagrams
 ![General Sequence Diagram](http://i.imgur.com/59A6oRv.jpg)
 
 ### Persistence
