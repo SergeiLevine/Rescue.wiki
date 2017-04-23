@@ -13,6 +13,8 @@ SDS - Software Design Specification, is a document with a main goal to give us a
 |Main ability|Description|Risk|
 |---|---|---|
 |Distribution|We are using database platform "Xampp", it's a local server that provides us all the needed features of SQL server.| High |
+|Management|Administrator will be able to follow the activities of all the participants in an event and provide/subtract different levels of permissions for users if needed|High| 
+|Sign/Log in|Users can sign in and Log in, all their activities will be saved and stored in the database for a better performance of "Master"|High|
 |||| 
 
 ## Related Documentation
