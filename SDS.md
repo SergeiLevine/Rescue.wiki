@@ -37,6 +37,11 @@ SDS - Software Design Specification, is a document with a main goal to give us a
 All the data will be saved on mysql DataBase. Data store structure:
 
 ### Non-functional Requirements
+The application will (in a future version) display a diffrent icon for each type of searcher: medic, climbing specialist, etc...
+The application will save navigational data after each event for analysis or police investigation.
+The application will save for each volunteer personal information including name and phone number.
+The administrator will have a seperate user name and password allowing access to all high level features.
+The user interface will be as simple and user friendly as possible..
 
 ## Risk Management
 | # | Risk | Severity | Probability | Response |
