@@ -26,9 +26,9 @@ All the data will be saved on mysql DataBase. Data store structure:
 ### Non-functional Requirements
 
 ## Risk Management
-| Risk          | Severity      | Response |
-| ------------- |:-------------| :-----  |
-| A tight schedule | High | Well defined goals and timetables for each iteration   |
+|   | Risk | Severity | Response |
+|---|------|----------|----------|
+| 1 | A tight schedule | High | Well defined goals and timetables for each iteration   |
 | Change of customer demands | High    | Communication with the customer in order to maintain updated with customer demands |
 |Cross platform ability (Android , iOS , Windows) |High   | The app will be developed as a web based app, to try and avoid the issue  |
 | Lack of programmer experience   | High |Consulting with the course staff as well as outside sources |
