@@ -20,6 +20,7 @@
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
+All the data will be saved on mysql DataBase. Data store structure:
 
 ### Non-functional Requirements
 
