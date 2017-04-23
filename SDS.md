@@ -28,7 +28,7 @@ All the data will be saved on mysql DataBase. Data store structure:
 
 ## Risk Management
 | # | Risk | Severity | Propbelity | Response |
-|---|------|----------|----------|
+|---|------|----------|----------|----------|
 | 1 | A tight schedule | High | Well defined goals and timetables for each iteration   |
 | 2 | Change of customer demands | High    | Communication with the customer in order to maintain updated with customer demands |
 | 3 | Cross platform ability (Android , iOS , Windows) |High   | The app will be developed as a web based app, to try and avoid the issue  |
