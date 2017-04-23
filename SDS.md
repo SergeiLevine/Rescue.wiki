@@ -2,7 +2,7 @@
 
 ## Introduction Document Goals
 
-### Main Product Features & Capabilities
+### 1. Main Product Features & Capabilities
 
 ## Related Documentation
 - [Risk Management](https://github.com/SergeiLevine/Rescue/wiki/Project-Inception%5CPlanning-Page)
@@ -10,7 +10,7 @@
 - [[sds]]
 - [[SDS Review Summary]]
 
-## UML Modeling
+## 2. UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
@@ -19,9 +19,9 @@
 
 ### Behaviour : Sequence and/or State Diagrams
 
-### Persistence
+### 3. Persistence
 
-### Non-functional Requirements
+### 4. Non-functional Requirements
 
 #### Security
 
