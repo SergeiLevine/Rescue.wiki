@@ -5,7 +5,7 @@
 ### Main Product Features & Capabilities
 
 ## Related Documentation
-- [Risk Management](./inception#risk-management)
+- [Risk Management](https://github.com/SergeiLevine/Rescue/wiki/Project-Inception%5CPlanning-Page)
 - [[user manual]]
 - [[sds]]
 - [[SDS Review Summary]]
