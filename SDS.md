@@ -6,9 +6,8 @@
 ### Main Product Features & Capabilities
 
 ## Related Documentation
-- [[user manual]]
+- [[User Manual]]
 - [[SRS]]
-- [[SDS Review Summary]]
 - [[Team]]
 
 ## UML Modeling
