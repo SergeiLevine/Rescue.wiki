@@ -27,7 +27,7 @@ All the data will be saved on mysql DataBase. Data store structure:
 ### Non-functional Requirements
 
 ## Risk Management
-| # | Risk | Severity | probability | Response |
+| # | Risk | Severity | Probability | Response |
 |---|------|----------|----------|----------|
 | 1 | A tight schedule | High | | Well defined goals and timetables for each iteration   |
 | 2 | Change of customer demands | High |  | Communication with the customer in order to maintain updated with customer demands |
