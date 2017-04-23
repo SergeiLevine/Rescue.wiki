@@ -6,9 +6,9 @@
 
 ## Related Documentation
 - [[user manual]]
-- [[SRS]](https://github.com/SergeiLevine/Rescue/blob/master/%D7%9E%D7%92%D7%99%D7%9C%D7%95%D7%AA.docx)
+- [[SRS]]
 - [[SDS Review Summary]]
-- [[Team]] (https://github.com/SergeiLevine/Rescue/wiki/Team)
+- [[Team]]
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
