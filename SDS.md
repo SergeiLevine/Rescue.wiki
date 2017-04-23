@@ -1,7 +1,7 @@
 # SDS - Software Design Specification
 
 ## Introduction
-SDS - Software Design Specification This Document is a documentation and its main goal is to give us a little "peek" to our system,it will demonstrate us the functionality of our app, how the app answers on the costumer's requirements, and how the app deals with the varies edge cases that were derived from the SRS Document.
+SDS - Software Design Specification, is a document with a main goal to give us a little "peek" in to our system. It will demonstrate the functionality of our app, how the app gives an answer to the customer's requirements and how the app deals with the varies edge cases that were derived from the SRS Document.
 
 ## Document Goals
 
