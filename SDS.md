@@ -15,7 +15,8 @@ SDS - Software Design Specification, is a document with a main goal to give us a
 |Distribution|We are using database platform "Xampp", it's a local server that provides us all the needed features of SQL server.| High |
 |Management|Administrator will be able to follow the activities of all the participants in an event and provide/subtract different levels of permissions for users if needed|High| 
 |Sign/Log in|Users can sign in and Log in, all their activities will be saved and stored in the database for a better performance of "Master"|High|
-|||| 
+|Future analysis|Administrator will be able to recover all the information of existing events for a future analysis of mistakes and making the ground teams more efficient in the future|Low| 
+|Continuation|We provide the ability to continue clients operation when a connection is lost and later retrieval of all the missing coordinates when the connection is restored. If client lost his smartphone or from some reason logged out, if the event is still active when he logs in again he will be able to continue the participation in the event|Medium|
 
 ## Related Documentation
 - [[User Manual]]
