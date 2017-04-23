@@ -20,6 +20,7 @@ SDS - Software Design Specification This Document is a documentation and its mai
 ### CRC Cards & Class Diagrams
 
 ### Behaviour : Sequence and/or State Diagrams
+![General Sequence Diagram](http://i.imgur.com/59A6oRv.jpg)
 
 ### Persistence
 All the data will be saved on mysql DataBase. Data store structure:
