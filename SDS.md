@@ -9,7 +9,9 @@ SDS - Software Design Specification, is a document with a main goal to give us a
 * Split the implementation between team members.
 * Setting of a basic standard that we need to follow.
 
-### Main Product Features & Capabilities
+## Main Product Features & Capabilities
+|Main ability|Description|
+|---|---|
 
 ## Related Documentation
 - [[User Manual]]
