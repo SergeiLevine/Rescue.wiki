@@ -23,7 +23,7 @@
 
 ### Non-functional Requirements
 
-### Risk Management
+## Risk Management
 | Risk          | Severity      | Response |
 | ------------- |:-------------| :-----  |
 | A tight schedule | High | Well defined goals and timetables for each iteration   |
