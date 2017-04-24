@@ -49,12 +49,12 @@ All the data will be saved on mysql DataBase. Data store structure:
 ## Risk Management
 | # | Risk | Severity | Probability | Response |
 |---|------|----------|----------|----------|
-| 1 | A tight schedule | 3| | Well defined goals and timetables for each iteration   |
-| 2 | Change of customer demands | 3|  | Communication with the customer in order to maintain updated with customer demands |
-| 3 | Cross platform ability (Android , iOS , Windows) | 3| | The app will be developed as a web based app, to try and avoid the issue  |
-| 4 | Lack of programmer experience | 3| | Consulting with the course staff as well as outside sources |
-| 5 | Security issues | 2| | The app will be secured with a login process|
-| 6 | Lacking team member communication | 1| | Weekly iteration meetings and discussion as well as constant communication through social media and other means. |
-| 7 | Programmer unavailability | 1| | Division into groups of at least two programmers per assignment |
-| 8 | Limited resources | 2| | Request of funds from the relevant factors and notifying the customer of probable additional cost |
+| 1 | A tight schedule | 3| 3| Well defined goals and timetables for each iteration   |
+| 2 | Change of customer demands | 3|  1| Communication with the customer in order to maintain updated with customer demands |
+| 3 | Cross platform ability (Android , iOS , Windows) | 3| 3| The app will be developed as a web based app, to try and avoid the issue  |
+| 4 | Lack of programmer experience | 3| 2| Consulting with the course staff as well as outside sources |
+| 5 | Security issues | 2| 3| The app will be secured with a login process|
+| 6 | Lacking team member communication | 1| 3| Weekly iteration meetings and discussion as well as constant communication through social media and other means. |
+| 7 | Programmer unavailability | 1| 1| Division into groups of at least two programmers per assignment |
+| 8 | Limited resources | 2| 2| Request of funds from the relevant factors and notifying the customer of probable additional cost |
 
