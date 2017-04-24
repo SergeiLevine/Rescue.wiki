@@ -58,9 +58,3 @@ All the data will be saved on mysql DataBase. Data store structure:
 | 7 | Programmer unavailability | Low | | Division into groups of at least two programmers per assignment |
 | 8 | Limited resources | Medium | | Request of funds from the relevant factors and notifying the customer of probable additional cost |
 
-
-### Security
-
-### Initial Test Plan (optional)
-
-### Wireframes
