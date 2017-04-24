@@ -1,22 +1,22 @@
 # SDS - Software Design Specification
 
 ## Introduction
-SDS - Software Design Specification, is a document with a main goal to give us a little "peek" in to our system. It will demonstrate the functionality of our app, how the app provides an answer to the customer's requirements and how the app deals with the varies edge cases that were derived from the SRS Document.
+SDS - Software Design Specification, is a document with a main goal to give us a little "peek" in to our system. It will demonstrate the functionality of our app, how the app provides an answer to the customer's requirements and how the app deals with the various edge cases that were derived from the SRS Document.
 
 ## Document Goals
 * Help us plan the system correctly and efficiently.
 * Stay in orderly structure, when you have a clear goal, you are better protected from errors.
-* Split the implementation between team members.
+* Split the implementation between team members, forming sub-teams to more efficiently complete tasks.
 * Setting of a basic standard that we need to follow.
 
 ## Main Product Features & Capabilities
 |Main ability|Description|Risk|
 |---|---|---|
 |Distribution|We are using database platform "Xampp", it's a local server that provides us all the needed features of SQL server.| High |
-|Management|Administrator will be able to follow the activities of all the participants in an event and provide/subtract different levels of permissions for users if needed|High| 
+|Management|Administrator will be able to monitor the activities of all the participants in an event and provide/remove different levels of permissions for users if needed|High| 
 |Sign/Log in|Users can sign in and Log in, all their activities will be saved and stored in the database for a better performance of "Master"|High|
 |Future analysis|Administrator will be able to recover all the information of existing events for a future analysis of mistakes and making the ground teams more efficient in the future|Low| 
-|Continuation|We provide the ability to continue clients operation when a connection is lost and later retrieval of all the missing coordinates when the connection is restored. If client lost his smartphone or from some reason logged out, if the event is still active when he logs in again he will be able to continue the participation in the event|Medium|
+|Continuation|We will provide the ability to continue clients operation when a connection is lost and later retrieval of all the missing coordinates when the connection is restored. If client lost his smartphone or from some reason logged out, if the event is still active when he logs in again he will be able to continue the participation in the event|Medium|
 
 ## Related Documentation
 - [[User Manual]]
@@ -39,11 +39,11 @@ SDS - Software Design Specification, is a document with a main goal to give us a
 All the data will be saved on mysql DataBase. Data store structure:
 
 ### Non-functional Requirements
-* The application will (in a future version) display a diffrent icon for each type of searcher: medic, climbing specialist, 
+* The application will (in a future version) display a different icon for each type of searcher: medic, climbing specialist, 
   etc...
 * The application will save navigational data after each event for analysis or police investigation.
 * The application will save for each volunteer personal information including name and phone number.
-* The administrator will have a seperate user name and password allowing access to all high level features.
+* The administrator will have a separate user name and password allowing access to all high level features.
 * The user interface will be as simple and user friendly as possible..
 
 ## Risk Management
@@ -54,7 +54,7 @@ All the data will be saved on mysql DataBase. Data store structure:
 | 3 | Cross platform ability (Android , iOS , Windows) | High | | The app will be developed as a web based app, to try and avoid the issue  |
 | 4 | Lack of programmer experience | High | | Consulting with the course staff as well as outside sources |
 | 5 | Security issues | Medium | | The app will be secured with a login process|
-| 6 | Lacking team member communication | Low | | Weekly iteration meetings and discussion |
+| 6 | Lacking team member communication | Low | | Weekly iteration meetings and discussion as well as constant communication through social media and other means. |
 | 7 | Programmer unavailability | Low | | Division into groups of at least two programmers per assignment |
 | 8 | Limited resources | Medium | | Request of funds from the relevant factors and notifying the customer of probable additional cost |
 
