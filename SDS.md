@@ -29,7 +29,7 @@ SDS - Software Design Specification, is a document with a main goal to give us a
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
-![Class Diagram](https://drive.google.com/open?id=0BxtVn82hv2oUX2lYMGlzUXZaNWs)
+![Class Diagram](https://drive.google.com/file/d/0BxtVn82hv2oUX2lYMGlzUXZaNWs/view)
 
 
 ### Behaviour : Sequence Diagrams
