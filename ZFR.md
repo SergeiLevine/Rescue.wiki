@@ -3,6 +3,12 @@
 ## Iteration Goals
 
 ## Team Roles
+- Alexey Kourin -
+- Daniel Potashnikov -
+- David Kaliner -
+- Nadav Eshed -
+- Sergei Levine -
+- Tal Rofeh -
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
