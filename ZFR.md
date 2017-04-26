@@ -8,11 +8,11 @@ This document describes how to develop what is required to continue the project.
 * The first round design method Scram.
 
 ## Team Roles
-- Alexey Kourin -
-- Daniel Potashnikov -
+- Alexey Kourin - Developing the main map screen and features relating to it.
+- Daniel Potashnikov - Server and Database development.
 - David Kaliner -
 - Nadav Eshed -
-- Sergei Levine -
+- Sergei Levine -Server and Database development.
 - Tal Rofeh -
 
 ## Task Management
