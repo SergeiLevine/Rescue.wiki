@@ -18,7 +18,7 @@ This document describes how to develop what is required to continue the project.
 #### Total Estimation
 #### Screen shots
 ![](http://i.imgur.com/ACBLek7.png)
-![](https://drive.google.com/uc?export=view&id=0BxtVn82hv2oURzlIeTZUNWoybmM/view)
+![](https://drive.google.com/uc?export=view&id=0BxtVn82hv2oURzlIeTZUNWoybmM)
 
 ## Retrospective
 
