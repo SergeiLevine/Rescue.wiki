@@ -18,12 +18,8 @@ This document describes how to develop what is required to continue the project.
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation
 #### Screen shots
+![](http://i.imgur.com/ACBLek7.png)
 
-## Documentation
-Relevant docs. diagrams
-
-## Meeting Summaries
-Meeting schedule for 27/4 15:30 with Boaz - We were talking on our current state on developing our website and we made a task list for the next time.
 
 ## Retrospective
 
