@@ -25,6 +25,6 @@ This document describes how to develop what is required to continue the project.
 
 ### Process, Methods & Tools
 - Visual Studio Code.
-- Firebase Database.
+- SQL Database.
 
 ## Next [[Iter1-MVP-XXX]] Planning
