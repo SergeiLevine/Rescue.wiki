@@ -25,5 +25,7 @@ This document describes how to develop what is required to continue the project.
 ### Process, Methods & Tools
 - Visual Studio Code.
 - SQL Database.
+- PHP server
+- Angular2 with semb google maps API.
 
 ## Next [[Iter1-MVP-XXX]] Planning
