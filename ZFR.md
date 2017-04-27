@@ -11,8 +11,8 @@ This document describes how to develop what is required to continue the project.
 - Alexey Kourin - Developing the main map screen and features relating to it.
 - Daniel Potashnikov - Server and Database development.
 - David Kaliner -
-- Nadav Eshed -
-- Sergei Levine -Server and Database development.
+- Nadav Eshed - App design.
+- Sergei Levine - Server and Database development.
 - Tal Rofeh -
 
 ## Task Management
