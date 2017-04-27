@@ -9,11 +9,10 @@ This document describes how to develop what is required to continue the project.
 
 ## Team Roles
 - Alexey Kourin - Developing the main map screen and features relating to it.
-- Daniel Potashnikov - Server and Database development.
+- Daniel Potashnikov & Sergei Levine - Server and Database development.
 - David Kaliner -
-- Nadav Eshed - App design.
-- Sergei Levine - Server and Database development.
-- Tal Rofeh -
+- Nadav Eshed - Scrum master & App design.
+- Tal Rofeh - Product owner.
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
