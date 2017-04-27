@@ -24,9 +24,12 @@ This document describes how to develop what is required to continue the project.
 Relevant docs. diagrams
 
 ## Meeting Summaries
+Meeting schedule for 27/4 15:30 with Boaz - We were talking on our current state on developing our website and we made a task list for the next time.
 
 ## Retrospective
 
 ### Process, Methods & Tools
+- Visual Studio Code.
+- Firebase Database.
 
 ## Next [[Iter1-MVP-XXX]] Planning
