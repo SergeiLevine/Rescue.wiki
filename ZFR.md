@@ -12,7 +12,7 @@ This document describes how to develop what is required to continue the project.
 - Daniel Potashnikov & Sergei Levine - Server and Database development.
 - David Kaliner -
 - Nadav Eshed - Scrum master & App design.
-- Tal Rofeh - Product owner.
+- Tal Rofeh - Mobile development.
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
