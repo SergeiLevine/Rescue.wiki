@@ -10,9 +10,8 @@ This document describes how to develop what is required to continue the project.
 ## Team Roles
 - Alexey Kourin - Developing the main map screen and features relating to it.
 - Daniel Potashnikov & Sergei Levine - Server and Database development.
-- David Kaliner -
+- David Kaliner & Tal Rofeh - Mobile development.
 - Nadav Eshed -  App design.
-- Tal Rofeh - Mobile development.
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
