@@ -29,3 +29,5 @@ This document describes how to develop what is required to continue the project.
 - Angular2 with semb google maps API.
 
 ## Next [[Iter1-MVP-XXX]] Planning
+
+Iteration 1: Basic functionality of GPS tracking system
