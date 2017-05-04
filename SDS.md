@@ -1,18 +1,18 @@
 # SDS - Software Design Specification
 
 ## Introduction
-SDS - Software Design Specification, is a document with a main goal to give us a little "peek" in to our system. It will demonstrate the functionality of our app, how the app provides an answer to the customer's requirements and how the app deals with the various edge cases that were derived from the SRS Document.
+SDS - Software Design Specification, is a document that will provide a little "peek" in to our system. It will demonstrate the functionality of our app, how the app meets the customer's requirements and how the app deals with the various edge cases that were derived from the SRS Document.
 
 ## Document Goals
 * Help us plan the system correctly and efficiently.
-* Stay in orderly structure, when you have a clear goal, you are better protected from errors.
+* To provide an orderly structure presenting clear goals in order to help minimize errors. 
 * Split the implementation between team members, forming sub-teams to more efficiently complete tasks.
 * Setting of a basic standard that we need to follow.
 
 ## Main Product Features & Capabilities
 |Main ability|Description|Risk|
 |---|---|---|
-|Distribution|We are using database platform "Xampp", it's a local server that provides us all the needed features of SQL server.| High |
+|Distribution|We are using the database platform "Xampp", it is a local server that provides us all the needed features of SQL server.| High |
 |Management|Administrator will be able to monitor the activities of all the participants in an event and provide/remove different levels of permissions for users if needed|High| 
 |Sign/Log in|Users can sign in and Log in, all their activities will be saved and stored in the database for a better performance of "Master"|High|
 |Future analysis|Administrator will be able to recover all the information of existing events for a future analysis of mistakes and making the ground teams more efficient in the future|Low| 
@@ -42,9 +42,9 @@ All the data will be saved on mysql DataBase. Data store structure:
 * The application will (in a future version) display a different icon for each type of searcher: medic, climbing specialist, 
   etc...
 * The application will save navigational data after each event for analysis or police investigation.
-* The application will save for each volunteer personal information including name and phone number.
+* The application will save for each volunteer's personal information including name and phone number.
 * The administrator will have a separate user name and password allowing access to all high level features.
-* The user interface will be as simple and user friendly as possible..
+* The user interface will be as simple and user friendly as possible.
 
 ## Risk Management
 | # | Risk | Severity | Probability | Response |
