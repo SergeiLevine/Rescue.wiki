@@ -28,7 +28,7 @@ injured or have lost their way. The unit is one of twelve operating units across
 
 ## Team Diversity:
 
-We are 6 Students of different ages (25-32), each of us with a different background(Russia, USA, Turkey and Israel).We all grew up in different parts of the world with a different cultures.We are using that cultural diversity to our advantage. By combining different ideas and opinions we create something that is much better than the sum of our parts and not simple and linear. In our group every team member has his weaknesses and his strengths, and our various backgrounds allow us to compliment each other's weaknesses. We believe this cultural mix has created a great team.
+We are 6 Students of different ages (25-32), each of us with a different background(Russia, USA, Turkey and Israel).We all grew up in different parts of the world with a different cultures and backgrounds. Our team is comprised of people who have moved to Israel from various places in the world including areas in the former Soviet Union as well as the United States. We aslo have native born Israelis, people who come from Europe and people with middle-eastern roots. We are using that cultural diversity to our advantage. By combining different ideas and opinions we create something that is much better than the sum of our parts and not simple and linear. In our group every team member has his weaknesses and his strengths, and our various backgrounds allow us to compliment each other's weaknesses. We believe this cultural mix has created a great team.
 
 ## Additional organizations who would be interested in our project:
 
