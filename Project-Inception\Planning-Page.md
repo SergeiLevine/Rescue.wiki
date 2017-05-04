@@ -25,12 +25,12 @@ Our team is planning to build a web app that will allow rescue teams on the grou
 
 | Risk          | Severity      | Response |
 | ------------- |:-------------| :-----  |
-| A tight schedule | High | Well defined goals and timetables for each iteration   |
-| Change of customer demands | High    | Communication with the customer in order to maintain updated with customer demands |
+| A tight schedule as well as challenging requirements  | High | Well defined goals and timetables for each iteration   |
+| Change of customer demands | High    | Constant communication with the customer in order to remain updated as to customer demands. |
 |Cross platform ability (Android , iOS , Windows) |High   | The app will be developed as a web based app, to try and avoid the issue  |
 | Lack of programmer experience   | High |Consulting with the course staff as well as outside sources |
-| Security issues |Medium|The app will be secured with a login process|
-|Lacking team member communication| Low| Weekly iteration meetings and discussion |
+| Security issues |Medium|The app will be secured with a login process, with separate privileges for admin and users  |
+|Lacking team member communication| Low| Weekly iteration meetings and discussion as well as constant communication between team members on social media |
 | Programmer unavailability|Low|Division into groups of at least two programmers per assignment |
 | Limited resources| Medium | Request of funds from the relevant factors and notifying the customer of probable additional cost |
 
