@@ -58,5 +58,5 @@ All the data will be saved on mysql DataBase. Data store structure:
 | 7 | Programmer unavailability | 1| 1| Division into groups of at least two programmers per assignment |
 | 8 | Limited resources | 2| 2| Request of funds from the relevant factors and notifying the customer of probable additional cost |
 
-Initial Test Plan:
+###Initial Test Plan:
 We will need to test each of the three sub-components (client , server and database) seperatly. That is- the ablility of the client to send GPS co-ordinates, the ability of the server to display on the map and the ability of the database to store data. 
