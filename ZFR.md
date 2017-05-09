@@ -28,6 +28,6 @@ This document describes how to develop what is required to continue the project.
 - PHP server
 - Angular2 with semb google maps API.
 
-## Next [[Iter1-MVP-XXX]] Planning
+## Next [[Iter1-MVP-XXX]] Planning (https://github.com/SergeiLevine/Rescue/wiki/MVP)
 
 Iteration 1: Basic functionality of GPS tracking system
