@@ -15,6 +15,7 @@ SDS - Software Design Specification, is a document that will provide a little "p
 |Distribution|We are using the database platform "Xampp", it is a local server that provides us all the needed features of SQL server.| High |
 |Management|Administrator will be able to monitor the activities of all the participants in an event and provide/remove different levels of permissions for users if needed|High| 
 |Sign/Log in|Users can sign in and Log in, all their activities will be saved and stored in the database for a better performance of "Master"|High|
+|Display co-ordinates| This is the main feature of the app. We will be able to see live on a map the location of searchers by their phone's GPS co-ordinates|High|
 |Future analysis|Administrator will be able to recover all the information of existing events for a future analysis of mistakes and making the ground teams more efficient in the future|Low| 
 |Continuation|We will provide the ability to continue clients operation when a connection is lost and later retrieval of all the missing coordinates when the connection is restored. If client lost his smartphone or from some reason logged out, if the event is still active when he logs in again he will be able to continue the participation in the event|Medium|
 
@@ -60,3 +61,7 @@ All the data will be saved on mysql DataBase. Data store structure:
 
 ### Initial Test Plan
 We will need to test each of the three sub-components (client , server and database) seperatly. That is- the ablility of the client to send GPS co-ordinates, the ability of the server to display on the map and the ability of the database to store data. 
+
+The first stage test will consist of marking locations by Tal Rofeh's phone in his home area and displaying the GPS co-ordinates on th map. These co-ordinates will also be saved in the database.
+
+Following stages of testing in further itarations will require displaying multiple persons co-ordinates and saving the data. 
