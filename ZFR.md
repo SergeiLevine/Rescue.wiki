@@ -30,4 +30,4 @@ This document describes how to develop what is required to continue the project.
 
 ## Next Iter1-[[MVP]] Planning 
 
-Iteration 1: Basic functionality of GPS tracking system
+Iteration 1: Basic functionality of GPS tracking system and map display system. Support for multiple searchers. Database functions.
