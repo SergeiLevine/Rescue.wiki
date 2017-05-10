@@ -17,6 +17,7 @@ SDS - Software Design Specification, is a document that will provide a little "p
 |Sign/Log in|Users can sign in and Log in, all their activities will be saved and stored in the database for a better performance of "Master"|High|
 |Display co-ordinates| This is the main feature of the app. We will be able to see live on a map the location of searchers by their phone's GPS co-ordinates|High|
 |Database|The database will store the searcher's information and co-ordinates|High|
+|Inter-app communication|The app will allow push messages and sending of media files (photos) to the admin|High|
 |Sign in|This feature will allow the admin to generate an event and invite searchers to join|Low|
 |Future analysis|Administrator will be able to recover all the information of existing events for a future analysis of mistakes and making the ground teams more efficient in the future|Low| 
 |Continuation|We will provide the ability to continue clients operation when a connection is lost and later retrieval of all the missing coordinates when the connection is restored. If client lost his smartphone or from some reason logged out, if the event is still active when he logs in again he will be able to continue the participation in the event|Medium|
