@@ -15,7 +15,7 @@ This document describes how to develop what is required to continue the project.
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
-#### link to [code](https://github.com/SergeiLevine/Rescue) here is the code of the prototype
+#### link to [code](https://github.com/SergeiLevine/Rescue/tree/master/Megilot_Rescue) here is the code of the prototype
 #### Total Estimation
 #### Screen shots
 ![](http://i.imgur.com/ACBLek7.png)
