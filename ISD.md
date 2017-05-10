@@ -1,4 +1,4 @@
-# Iteration 2 - Incremental Software Release
+# Iteration 2 - Incremental Software Development
 
 ## Iteration Goals
 
@@ -24,4 +24,4 @@
 - PHP server
 - Angular2 with semb google maps API.
 
-## Next Iter3-[[ISR]] Incremental Software Release 2
+## Next Iter3-[[ISR]] Incremental Software Development 2
