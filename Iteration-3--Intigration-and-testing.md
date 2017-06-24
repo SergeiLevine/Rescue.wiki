@@ -31,9 +31,9 @@ Team Roles
 
 #### Screen shots
 [Login Page](http://i.imgur.com/06DPjIZ.jpg)
-![](http://i.imgur.com/IutZ21E.jpg)
-![](http://i.imgur.com/XDnpV2o.jpg)
-![](http://i.imgur.com/KVb1vGL.jpg)
-![](http://i.imgur.com/nI14JfP.jpg)
+[Create Events](http://i.imgur.com/IutZ21E.jpg)
+[Events Summery](http://i.imgur.com/XDnpV2o.jpg)
+[Main Page](http://i.imgur.com/KVb1vGL.jpg)
+[App login page](http://i.imgur.com/nI14JfP.jpg)
 ## Next Iter4-[[Summery]]
 
