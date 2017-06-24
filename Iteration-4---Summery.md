@@ -1,31 +1,29 @@
 ## Summery:
-* In the beginning we started our project as an application for the organization "Yedidim". Later on we changed to the organization to "Naot Lemida" because we realized that the project of "Yedidim" was too complicated for course requirements. After we change our organization we had a meeting with Eden (The contact of the organization) and realized the organizations demands. Right after that we started a massive work on the project and made up most of the gaps in the SDS,SRS ZFR and all the Iterations.
+* We were requested to create a app for the Megilot-Dead Sea rescue team. In essence the app is meant to allow tracking of the searchers cell phones by GPS and display the path they have taken on a computer screen. We were told that up till now the Rescue team had relied on regular maps with no way to actually track where people had been searching and where not. We had a number of meetings with the Teams representitive in order to fully understand their requirments and update them on our progress. We can divide the requirments into two seperate groups: basic functionality and advanced features.
 
-* The organization demands were: 
-  1. An application for scheduling of "helping" lessons.
-  2. The application will be able to get the wanted hours from the student and the teachers and save it in the DB.
-  3. Coordinators will be able to get the options and merge between it and save it to a schedule.
-  4. In addition the application will be able to produce reports about student, tutors and lessons.
+* Basic Functionality:
+1) The ability to track real time GPS data from Team members and display their path on a computer.
+2) Creating an event- thus allowing searchers to log in and display their location 
+3) Client side app 
+4) Saving information recorded during the search for police 
 
-Thanks to the complicate situation with the changing organization we finished the i. and ii. The other two, iii. and iv. we finished only partially and we will finish during the summer.
+* Advanced Functionality:
+1) Sending photos to the client side app for identification
+2) Push notifications to the team members
 
-* Drawing lessons:
-  * Most of the work were dune on planing the project instead of investing all of that work in the code working.
-  * Did not had a previous knowledge with GitHub, Git, Kinds of servers that we can work with.
-  * We split in to two groups without contacting too much with each other - The two groups should have continuous contact with each other.
+All aspects of the app with the expception of the photo sharing and push notifications are currently working.
 
-* The Project Experience and Team Spirit
-  * Working with Four different computers: For the first time in forever we had to program from four different computers threw Git and GitHub.
-  * Working with the courses tools gave us experience and strengthened our ability to learn new things on our own.
-  * Working in a group of four people taught us to work together, to to settle when needed and to make decisions and to take risks(like choosing to work with MVC5).
+* Lessons learned from this project:
+  * A significant amount of time was spent on the planning stages.
+  * It is critical to fully understand the customer's requirments before beginning to develop the product.
+  * We did not have prior knowledge of Git , PHP , and the latest versions of Angular JS.
+
+* Our Experience and Team Spirit:
+  * In order to work most efficiently we split into three sub teams: Database , Client and Master. During the course of the work some people finished their tasks earlier than others so they helped other team members. This allows spreading of knowledge among all of us.
+  * We worked with some new programming languages that we have never learned - PHP and Angular JS. This of course caused some difficulty but we were able to overcome it with the help of teaching staff.
 
 * Programming Languages, Software and Technologies
-  * Client Side: JavaScript, Angular, Brackets, CSS, HTML.
-  * Server Side: VisualStudio, c#, MVC5, ASP.NET.
+  * Angular , PHP , JavaScript, HTML , CSS
 
 ## Software Security
-  * Wanted: Min security.The DB has only basic information about the users like names and phone number (not even ID).
-  * Available: The system has the security with the RSA algorithm that comes with ASP.NET, MVC5. 
-
-## Results:
-[Slide show](https://github.com/einavshazo/Naot_learning/blob/master/slideshow/סיכום%20פרוייקט.pptx)
+  * The app is password protected and only the Master computer can add people to the database.
