@@ -2,22 +2,15 @@
 
 ## Iteration Goals
 
-* 
-* 
+* Saving data when phone's screen closed.
+* Intigration between server client and master sides.
+* Designing the app and the Master side
 
 ## Issue Management
 [Our Issues](https://github.com/SergeiLevine/Rescue/issues)
 
 ## Tests
-- [x]  
-- [x] 
+- [x]  create events
+- [x]  check historical events
 
-## Points:
-* 
-*
 
-Total: -- points
-
-## Results:
-### what has done:
-![description](link)
