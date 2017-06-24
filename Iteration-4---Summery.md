@@ -17,10 +17,12 @@ All aspects of the app with the expception of the photo sharing and push notific
   * A significant amount of time was spent on the planning stages.
   * It is critical to fully understand the customer's requirments before beginning to develop the product.
   * We did not have prior knowledge of Git , PHP , and the latest versions of Angular JS.
+  * Inter-team communication is critical to efficiently utilize our time. In order to do this we used Whatsapp groups to communicate. Thus all members of the team remain up to date.
 
 * Our Experience and Team Spirit:
   * In order to work most efficiently we split into three sub teams: Database , Client and Master. During the course of the work some people finished their tasks earlier than others so they helped other team members. This allows spreading of knowledge among all of us.
   * We worked with some new programming languages that we have never learned - PHP and Angular JS. This of course caused some difficulty but we were able to overcome it with the help of teaching staff.
+  * Using social media (FaceBook and Whatsapp) we learned to communicate efficiently and help each other.
 
 * Programming Languages, Software and Technologies
   * Angular , PHP , JavaScript, HTML , CSS
