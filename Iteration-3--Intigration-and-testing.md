@@ -30,7 +30,7 @@ Team Roles
 - Angular2 with semb google maps API.
 
 #### Screen shots
-![](http://i.imgur.com/06DPjIZ.jpg)
+![Login Page](http://i.imgur.com/06DPjIZ.jpg)
 ![](http://i.imgur.com/IutZ21E.jpg)
 ![](http://i.imgur.com/XDnpV2o.jpg)
 ![](http://i.imgur.com/KVb1vGL.jpg)
