@@ -30,8 +30,10 @@ Team Roles
 - Angular2 with semb google maps API.
 
 #### Screen shots
-![](http://imgur.com/06DPjIZ)
-![](https://drive.google.com/open?id=0B6pom9LatxZYaC1IbmdWQjBoT1BucnR2eHZaUGJHZTc0SGtF)
-
+![](http://i.imgur.com/06DPjIZ.jpg)
+![](http://i.imgur.com/IutZ21E.jpg)
+![](http://i.imgur.com/XDnpV2o.jpg)
+![](http://i.imgur.com/KVb1vGL.jpg)
+![](http://i.imgur.com/nI14JfP.jpg)
 ## Next Iter4-[[Summery]]
 
