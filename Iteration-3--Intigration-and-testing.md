@@ -29,5 +29,5 @@ Team Roles
 - PHP server
 - Angular2 with semb google maps API.
 
-## Next Iter4-[[Summery]] Summery
+## Next Iter4-[[Summery]]
 
