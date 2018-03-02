@@ -50,4 +50,4 @@ We discuss development at our [gitter channel](https://gitter.im/Megilot-Rescue/
 
 Contact us
 
-by gitthub users or by email Nadav3200@gmail.com.
+by gitthub users or by email Nadav@gmail.com.
